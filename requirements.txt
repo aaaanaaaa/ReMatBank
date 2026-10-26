@@ -1,0 +1,4 @@
+# Install the CUDA build matching the host driver. The reported campaigns used:
+torch==2.5.1
+
+# Triton is optional. If it is unavailable, codec.py uses the eager PyTorch path.
